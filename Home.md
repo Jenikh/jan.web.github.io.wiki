@@ -1,0 +1,1 @@
+`<div class="panel"><a href="./index.html" target="_blank" rel="noopener noreferrer"><button type="button">Úvod</button></a><div class="panel"><a href="./files.html" target="_blank" rel="noopener noreferrer"><button type="button">Soubory</button></a></div>`
